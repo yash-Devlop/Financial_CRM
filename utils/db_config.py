@@ -117,7 +117,8 @@ def init_empty_tables():
 
     except Exception as err:
         conn.rollback()
-        print(f"Cannot create empty tables\n\n {err}")
+        print(f"\033[91mWARN\033[0m:     Cannot create empty tables")
+        print(f"\033[93mERR\033[0m:      {err}")
     finally:
         conn.close()
 
